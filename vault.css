@@ -1,0 +1,8 @@
+.av{width:100%;height:100%;display:block}
+.vhead{display:flex;gap:14px;align-items:center}#pfAv{width:72px;height:72px;flex:none}
+.vavatars{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin:0 0 16px}
+.vpick{padding:2px;border:2px solid transparent;border-radius:50%;background:none;aspect-ratio:1}
+.vpick.on{border-color:#22d3ee;box-shadow:0 0 14px #22d3ee88}
+.vrow{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid #a855f733;font-size:12px;overflow-wrap:anywhere}
+.vcenter{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+@media(max-width:420px){.vavatars{grid-template-columns:repeat(4,1fr)}}
